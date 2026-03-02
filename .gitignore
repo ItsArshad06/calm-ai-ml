@@ -1,0 +1,7 @@
+node_modules/
+memory.json
+.env
+__pycache__/
+git init
+git add .
+git commit -m "Initial Calm AI with Ollama integration"
